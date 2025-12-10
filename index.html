@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Aşk Sitesi</title>
+
+<style>
+:root{
+  --bg1:#f05bdc;
+  --bg2:#a15ef3;
+  --bg3:#d686e0;
+  --card-bg: rgba(255,255,255,0.06);
+  --glass: rgba(245, 224, 224, 0.06);
+  --accent:#ff6fa3;
+  --muted:#222031;
+}
+
+html,body{
+  height:100%; margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+body{
+  background: linear-gradient(180deg,var(--bg1),var(--bg2) 45%, var(--bg3));
+  color:var(--muted);
+  -webkit-font-smoothing:antialiased;
+  padding:28px;
+  box-sizing:border-box;
+}
+
+.container{max-width:1100px;margin:0 auto;}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px
+}
+
+header h1{font-size:20px;margin:0;letter-spacing:-0.2px}
+
+nav a{
+  margin-left:12px;
+  text-decoration:none;
+  color:rgba(0,0,0,0.6);
+  font-weight:600;
+}
+
+nav a:hover{color:var(--accent)}
+
+.hero{
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:24px;
+  margin-top:26px;
+  align-items:center
+}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;}
+}
+
+.title{
+  font-size:34px;
+  font-weight:800;
+  line-height:1.02;
+  margin:0 0 12px 0;
+}
+
+.lead{
+  color:rgba(0,0,0,0.6);
+  margin:0 0 18px 0;
+}
+
+.btn{
+  display:inline-block;
+  padding:10px 14px;
+  border-radius:10px;
+  background:var(--accent);
+  color:rgb(219, 198, 198);
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  transition:transform .18s ease;
+}
+
+.btn:hover{transform:translateY(-3px)}
+
+.card{
+  background:var(--glass);
+  backdrop-filter: blur(8px);
+  padding:18px;
+  border-radius:14px;
+  box-shadow:0 8px 30px rgba(18,12,32,0.06);
+}
+
+.carousel-wrap{
+  position:relative;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.carousel{
+  display:flex;
+  gap:6px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  padding:12px;
+}
+
+.carousel img{
+  min-width:100%;
+  height:380px;
+  object-fit:cover;
+  border-radius:8px;
+  scroll-snap-align:center;
+  flex-shrink:0;
+}
+
+.carousel::-webkit-scrollbar{height:10px}
+.carousel::-webkit-scrollbar-thumb{
+  background:rgba(196, 55, 55, 0.12);
+  border-radius:999px;
+}
+
+.carousel-controls{
+  position:absolute;
+  left:0; right:0;
+  top:50%;
+  transform:translateY(-50%);
+  display:flex;
+  justify-content:space-between;
+  padding:0 8px;
+}
+
+.circle{
+  width:44px;
+  height:44px;
+  border-radius:999px;
+  background:rgba(245, 228, 228, 0.8);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+main{
+  margin-top:28px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:18px;
+}
+
+.grid2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+
+@media(max-width:900px){
+  .grid2{grid-template-columns:1fr}
+}
+
+h3{margin:0 0 8px 0;font-size:18px}
+p{margin:0;color:rgba(0,0,0,0.62)}
+
+.me-letter{white-space:pre-line}
+
+.embed{
+  background:rgba(0,0,0,0.06);
+  height:200px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:rgba(0,0,0,0.45);
+}
+
+footer{
+  margin-top:24px;
+  text-align:center;
+  color:rgba(0,0,0,0.42);
+  font-size:13px
+}
+
+.muted{color:rgba(0,0,0,0.45);font-size:14px}
+.pill{
+  display:inline-block;
+  padding:6px 10px;
+  border-radius:999px;
+  background:rgba(235, 7, 7, 0.12);
+  font-weight:700
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<header>
+<h1>Sevgilimin Sitesine Hoşgeldiniz❤ </h1>
+<nav>
+<a href="#about">Hakkında</a>
+<a href="#mektup">Mektup</a>
+<a href="#surprise">Sürpriz</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2 class="title">Sevgilime Özel Site</h2>
+<p class="lead"></p>
+
+<div style="display:flex;gap:10px;margin-top:12px">
+<a class="btn" href="#mektup">Mektuba Git</a>
+
+</div>
+
+<div style="margin-top:20px" class="muted">
+  
+<code></code>
+</div>
+</div>
+
+<aside class="card">
+<div style="font-weight:800;font-size:16px;margin-bottom:8px"></div>
+
+<div class="carousel-wrap">
+<div id="carousel" class="carousel">
+<img src="imge/foto1.jpg" alt="1" onerror="this.style.display='none'">
+<img src="imge/foto2.jpg" alt="2" onerror="this.style.display='none'">
+<img src="imge/foto3.jpg" alt="3" onerror="this.style.display='none'">
+<img src="imge/foto4.jpg" alt="4" onerror="this.style.display='none'">
+<img src="imge/foto5.jpg" alt="5" onerror="this.style.display='none'">
+<img src="imge/foto6.jpg" alt="5" onerror="this.style.display='none'">
+</div>
+
+<div class="carousel-controls">
+<div class="circle" id="prev">◀</div>
+<div class="circle" id="next">▶</div>
+</div>
+</div>
+
+<div style="margin-top:12px;font-size:13px;color:rgba(0,0,0,0.55)">
+Kaydır veya okları kullan.
+</div>
+</aside>
+</section>
+
+<main>
+
+<section id="about" class="card">
+<h3>Hakkında</h3>
+<p class="muted" style="margin-top:6px">Sevgilim  hakkında birkaç tatlı Bilgi.</p>
+
+<div style="margin-top:10px" class="grid2">
+<div>
+<strong></strong>
+<ul style="margin-top:8px">
+<li>Yemek yemeyi sever (Aynı benim gibi)</li>
+<li>Doğum günü 12 Mayıs</li>
+<li>En sevdiği renk Mor</li>
+<li>Burcu Boğa</li>
+<li>En sevdiği meyve Erik</li>
+<li>En sevdiği Çikoleyta: Browni ve Karemiyo</li>
+<li>Gözleri Kahverengi</li>
+<li>En sevdiği kişi İsee Sevgilisi(Yani Ben)</li>
+</ul>
+</div>
+
+
+</section>
+
+
+
+<p class="muted" style="margin-top:8px"></p>
+</section>
+<section id="mektup" class="card">
+<h3>Mektup</h3>
+<p class="me-letter" style="margin-top:8px">
+ Seninle güldüm 
+ Seninle ağladım 
+ Hayatın her rengini seninle tattım 
+ Sen benim en güzel yanımsın 
+ En büyük şansımsın
+Sonsuza kadar KALBİMDEKİ tek limansın
+</p>
+</section>
+
+<section id="playlist" class="card">
+<h3>Mini Çalma Listesi</h3>
+<div style="margin-top:10px">
+<iframe style="border-radius:12px"
+src="https://open.spotify.com/embed/album/7mNjhEInsDbUDVWUeakl1p?utm_source=generator"
+width="100%" height="380" frameborder="0"
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+</div>
+</section>
+
+
+<section id="surprise" class="card">
+<h3>Konfeti Sürprizi</h3>
+<p class="muted" style="margin-top:8px"></p>
+<div style="margin-top:12px">
+<button id="confettiBtn" class="btn">Konfeti Gönder 🎉</button>
+</div>
+</section>
+
+</main>
+
+
+
+</div>
+
+<!-- Confetti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+<script>
+// Carousel
+(function(){
+  const carousel = document.getElementById('carousel');
+  const next = document.getElementById('next');
+  const prev = document.getElementById('prev');
+
+  function scrollAmount(dir=1){
+    const w = carousel.clientWidth;
+    carousel.scrollBy({left: w * dir, behavior:'smooth'});
+  }
+
+  next.addEventListener('click', ()=> scrollAmount(1));
+  prev.addEventListener('click', ()=> scrollAmount(-1));
+
+  window.addEventListener('keydown', (e)=>{
+    if(e.key === 'ArrowRight') scrollAmount(1);
+    if(e.key === 'ArrowLeft') scrollAmount(-1);
+  });
+})();
+
+// Confetti button
+(function(){
+  const btn = document.getElementById('confettiBtn');
+  btn.addEventListener('click', ()=>{
+    confetti({ particleCount:120, spread:160, origin:{y:0.5} });
+
+    const duration = 1500;
+    const end = Date.now() + duration;
+
+    (function frame(){
+      confetti({ particleCount:6, angle:60, spread:55, origin:{x:0} });
+      confetti({ particleCount:6, angle:120, spread:55, origin:{x:1} });
+      if(Date.now() < end) requestAnimationFrame(frame);
+    })();
+  });
+})();
+
+// Hide broken images
+(function(){
+  const imgs = document.querySelectorAll('#carousel img');
+  imgs.forEach(i=>{
+    i.addEventListener('error', ()=> { i.style.display='none'; });
+  });
+})();
+</script>
+
+</body>
+</html>
